@@ -1,0 +1,16 @@
+# Data files (download from Kaggle, see README)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store
